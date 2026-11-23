@@ -1,6 +1,6 @@
 Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a small, secure website builder that keeps everything in plain files, so there's no database to set up. Upload it to almost any web host, open your browser, and edit your pages by clicking on the text.
 
-**[Download the latest version](https://github.com/webzing/teeny/releases/latest)** · [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
+**[Download the latest version](https://github.com/webzing/teeny/releases/latest)** · [Website](https://teenycms.github.io) · [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
 
 ## Start here
 

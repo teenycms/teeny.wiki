@@ -14,6 +14,7 @@
 - [Making a plugin](Making-a-plugin)
 
 **Links**
+- [Website](https://teenycms.github.io)
 - [Download](https://github.com/webzing/teeny/releases/latest)
 - [User guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
 - [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md)
