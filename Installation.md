@@ -1,0 +1,45 @@
+Installing Teeny takes about two minutes. You only need a web host with PHP.
+
+## What you need
+
+- PHP **8.1 or newer** (almost every shared host has this)
+- The `json` and `dom` PHP extensions (both are normally on). `gd` is optional and lets Teeny resize images.
+- Apache, LiteSpeed, IIS or nginx. No database.
+
+## Steps
+
+1. **Download** `teeny-cms-x.y.z.zip` (not the update zip) from the [latest release](https://github.com/webzing/teeny/releases/latest).
+2. **Upload** it with your host's File Manager (or FTP) into the folder for your site, for example `public_html`, and **Extract** it there. The files are at the top of the zip, so they land in the right place.
+3. **Check hidden files.** In cPanel's File Manager, turn on *Settings → Show Hidden Files* and make sure `.htaccess` is there. It protects your content.
+4. **Permissions:** the `data` and `uploads` folders must be writable (`755`, or `775` on some hosts).
+5. **Open the installer** at `https://your-site.com/install.php` and fill it in:
+   - your site name
+   - your owner account (username and a password of at least 10 characters; add your email so you can reset it later)
+   - a starting layout and a look (both can be changed later)
+6. **Save your password and rescue code.** The welcome page shows a rescue code that lets you set a new password from the sign-in page if you ever forget it, even without email. Copy it or download it as a text file.
+7. **Set up email** in **Preferences → Email** so reset links and message alerts can reach you. See [Email and password recovery](Email-and-password-recovery).
+8. **Delete `install.php`** from your server. It locks itself after installing, so this is just extra safety. Delete the zip too.
+
+Your Studio (the editing area) is at `https://your-site.com/admin/`.
+
+## Installing in a subfolder
+
+Teeny works in a subfolder too, for example `https://your-site.com/site/`. Upload it into that folder and open `https://your-site.com/site/install.php`.
+
+## nginx servers
+
+`.htaccess` files are ignored by nginx, so ask your host to add the rules from the [guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md#extra-nginx-servers) to your server block, above the PHP `location`.
+
+## Behind Cloudflare
+
+Turn on **SSL/TLS → Edge Certificates → Always Use HTTPS** so visitors always reach the secure address. If the Studio sign-in cookie isn't marked "secure" behind your proxy, set `TEENY_FORCE_HTTPS` in `config.php` (see `config.sample.php`).
+
+## Try it on your own computer
+
+If PHP is installed, open a terminal in the Teeny folder and run:
+
+```
+php -S localhost:8000
+```
+
+Then visit <http://localhost:8000>.

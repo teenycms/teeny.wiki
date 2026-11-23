@@ -1,0 +1,39 @@
+### Is Teeny free?
+
+Yes. It's free and open source under the [Apache License 2.0](https://github.com/webzing/teeny/blob/main/LICENSE). Use it for your own sites and for client work. If you share a modified version, it must use its own name and logo (see [NOTICE](https://github.com/webzing/teeny/blob/main/NOTICE)).
+
+### Do I need a database?
+
+No. Pages, settings and messages are saved as plain files in the `data/` folder, protected so visitors can't open them.
+
+### Which hosting works?
+
+Almost any shared host with PHP 8.1 or newer: cPanel, DirectAdmin, Plesk and others. Apache, LiteSpeed, IIS and nginx all work.
+
+### How do I back up my site?
+
+In the Studio, open the profile menu → **Vault** → **Download site copy**, and download your images too. Or copy the `data/` and `uploads/` folders by FTP. That's your whole site.
+
+### Can I move my site to another host?
+
+Yes. Copy the whole folder (including `data/` and `uploads/`) to the new host. Then update **Preferences → Search engines → Website address**, and enter your SMTP password again in **Preferences → Email** (it's never included in backups).
+
+### Can more than one person edit?
+
+Yes. Add people under **Team** as **Owners** (everything) or **Editors** (write pages and manage images, but can't delete pages, change settings, manage the team or install anything).
+
+### Does Teeny track visitors?
+
+Only if you leave visitor counting on (**Preferences → Messages & statistics**). It counts visits without cookies and without storing IP addresses.
+
+### Is it safe to install themes and plugins from other people?
+
+Safer than most systems: plugins can't run code on your server, their styles only affect their own section, and their JavaScript runs in a sealed sandbox. New plugins start switched off so an owner can review them. Still, only install packages from people you trust.
+
+### Can I edit the footer?
+
+Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, move it left, center or right, or hide it on a page.
+
+### Where's the changelog?
+
+[CHANGELOG.md](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) lists every release and the files to upload.
