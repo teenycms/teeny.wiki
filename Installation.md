@@ -36,7 +36,7 @@ Turn on **SSL/TLS → Edge Certificates → Always Use HTTPS** so visitors alway
 
 ## Try it without a web host
 
-**In your browser, nothing to install.** Click [Open in GitHub Codespaces](https://codespaces.new/webzing/teeny?quickstart=1) and sign in to GitHub (a free account is fine). After about a minute Teeny opens in a preview tab with the installer. If VS Code asks whether you trust the authors of the files, click **Trust Folder & Continue** so Teeny can start. The test site lives in your own Codespace; stop or delete it when you're done.
+**In your browser, nothing to install.** Click [Open in GitHub Codespaces](https://codespaces.new/webzing/teeny?quickstart=1) and sign in to GitHub (a free account is fine). After about a minute Teeny opens in a new browser tab with the installer. If VS Code asks whether you trust the authors of the files, click **Trust Folder & Continue**. If no tab opens (your browser may block it), open the **Ports** tab at the bottom of VS Code and click the globe icon next to **Teeny CMS**. The test site lives in your own Codespace; stop or delete it when you're done.
 
 **With PHP 8.1 or newer**, open a terminal in the Teeny folder and run:
 
