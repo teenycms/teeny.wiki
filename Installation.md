@@ -51,3 +51,7 @@ docker run --rm -p 8000:8000 -v "${PWD}:/app" -w /app php:8.3-cli php -S 0.0.0.0
 ```
 
 Then visit <http://localhost:8000>. `router.php` (included from version 1.4.4) makes PHP's built-in server follow the same rules as a real host. It's for trying Teeny only, not for a live site.
+
+---
+
+*"Plain-file publishing, simplified."*

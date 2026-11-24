@@ -18,6 +18,10 @@ In the Studio, open the profile menu → **Vault** → **Download site copy**, a
 
 Yes. Copy the whole folder (including `data/` and `uploads/`) to the new host. Then update **Preferences → Search engines → Website address**, and enter your SMTP password again in **Preferences → Email** (it's never included in backups).
 
+### Can I keep my site in Git?
+
+Yes. Your whole site is plain files, so you can commit the Teeny folder, including `data/` and `uploads/`, to see every change and roll back if you need to. Use a **private** repository only: `data/` holds password hashes, two-factor secrets, contact messages and subscriber emails. Teeny's own `.gitignore` leaves those folders out, so remove those lines in your site's copy if you want them tracked. Inside the Studio, every page also keeps its last 20 versions under **Version history**.
+
 ### Can more than one person edit?
 
 Yes. Add people under **Team** as **Owners** (everything) or **Editors** (write pages and manage images, but can't delete pages, change settings, manage the team or install anything).
@@ -37,3 +41,7 @@ Yes, right on the page: open any page in the editor and click the footer at the 
 ### Where's the changelog?
 
 [CHANGELOG.md](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) lists every release and the files to upload.
+
+---
+
+*"Teeny footprint. Full control."*

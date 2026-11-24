@@ -27,3 +27,7 @@ Each entry in the [changelog](https://github.com/webzing/teeny/blob/main/CHANGEL
 
 - Check the changelog for anything to do afterwards. For example, 1.0.3 added **Preferences → Email**, and 1.1.0 added rescue codes, which you create in **Profile & security**.
 - If something looks old, do a hard refresh (Ctrl+F5 or Cmd+Shift+R). Each release changes the version number, so browsers normally load the new files on their own.
+
+---
+
+*"Tiny CMS. Zero database."*

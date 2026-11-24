@@ -1,4 +1,4 @@
-Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a small, secure website builder that keeps everything in plain files, so there's no database to set up. Upload it to almost any web host, open your browser, and edit your pages by clicking on the text.
+Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a simple website builder anyone can use, and **your whole website is just a folder**. Click any text on your page and type. There's no database to set up, so it runs on the cheapest shared hosting or a basic VPS.
 
 **[Download the latest version](https://github.com/webzing/teeny/releases/latest)** · [Website](https://teenycms.github.io) · [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
 
@@ -19,6 +19,13 @@ Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a small, secure we
 | Design my own look | [Making a theme](Making-a-theme) |
 | Add a new kind of section | [Making a plugin](Making-a-plugin) |
 
+## Why Teeny
+
+- **Easy for everyone.** Click any text on your page and type. No code, no manuals. It installs in about two minutes, and you can [try it in your browser](Try-it-in-your-browser) first.
+- **No database, no migrations.** It runs on the cheapest shared hosting or a basic VPS. Updating means copying new files, with no upgrade scripts that can break your site. See [Updating](Updating).
+- **Your whole site is a folder.** Back it up by zipping it, move it by copying it, or keep it in a private Git repo. You also get a one-click backup in the Studio and the last 20 versions of every page.
+- **Fast by default.** Visitors get ready-made pages and about 12 KB of code. There are no heavy queries, no plugin bloat, and nothing to compile. The whole app is a 200 KB download.
+
 ## What Teeny is good for
 
 Landing pages, portfolios, simple documentation, photo galleries and link-in-bio pages. One person or a small team can run a good-looking site without learning how websites work.
@@ -34,3 +41,7 @@ Landing pages, portfolios, simple documentation, photo galleries and link-in-bio
 
 - Something broken? Check [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/webzing/teeny/issues).
 - Found a security problem? Please report it privately: **Security → Report a vulnerability** on the repository. Don't open a public issue.
+
+---
+
+*"The website builder that fits in a folder."*
