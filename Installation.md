@@ -34,12 +34,20 @@ Teeny works in a subfolder too, for example `https://your-site.com/site/`. Uploa
 
 Turn on **SSL/TLS → Edge Certificates → Always Use HTTPS** so visitors always reach the secure address. If the Studio sign-in cookie isn't marked "secure" behind your proxy, set `TEENY_FORCE_HTTPS` in `config.php` (see `config.sample.php`).
 
-## Try it on your own computer
+## Try it without a web host
 
-If PHP is installed, open a terminal in the Teeny folder and run:
+**In your browser, nothing to install.** Click [Open in GitHub Codespaces](https://codespaces.new/webzing/teeny?quickstart=1) and sign in to GitHub (a free account is fine). After about a minute Teeny opens in a preview tab with the installer. The test site lives in your own Codespace; stop or delete it when you're done.
+
+**With PHP 8.1 or newer**, open a terminal in the Teeny folder and run:
 
 ```
-php -S localhost:8000
+php -S localhost:8000 router.php
 ```
 
-Then visit <http://localhost:8000>.
+**With Docker** (no PHP needed), in the Teeny folder run:
+
+```
+docker run --rm -p 8000:8000 -v "${PWD}:/app" -w /app php:8.3-cli php -S 0.0.0.0:8000 router.php
+```
+
+Then visit <http://localhost:8000>. `router.php` (included from version 1.4.4) makes PHP's built-in server follow the same rules as a real host. It's for trying Teeny only, not for a live site.
