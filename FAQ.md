@@ -32,7 +32,7 @@ Safer than most systems: plugins can't run code on your server, their styles onl
 
 ### Can I edit the footer?
 
-Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, move it left, center or right, or hide it on a page.
+Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, add links and social media icons, move it left, center or right, or hide it on a page. New sites start with "© 2026 Your Site · Built with Teeny CMS", which you're free to change or remove.
 
 ### Where's the changelog?
 
