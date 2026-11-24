@@ -2,7 +2,7 @@ Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a small, secure we
 
 **[Download the latest version](https://github.com/webzing/teeny/releases/latest)** · [Website](https://teenycms.github.io) · [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
 
-**Try it first, without a web host:** open your own private copy of Teeny in the browser, ready to install. If VS Code asks whether you trust the files, click **Trust Folder & Continue**.
+**Try it first, without a web host:** open your own private copy of Teeny in the browser, ready to install. If VS Code asks whether you trust the files, click **Trust Folder & Continue**. Step by step: [Try it in your browser](Try-it-in-your-browser).
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/webzing/teeny?quickstart=1)
 
@@ -10,7 +10,7 @@ Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a small, secure we
 
 | I want to… | Read |
 |---|---|
-| Try Teeny before installing it | [Try it without a web host](Installation#try-it-without-a-web-host) |
+| Try Teeny before installing it | [Try it in your browser](Try-it-in-your-browser) |
 | Put Teeny on my web host | [Installation](Installation) |
 | Move to a newer version | [Updating](Updating) |
 | Make password reset emails work, or get back in without email | [Email and password recovery](Email-and-password-recovery) |

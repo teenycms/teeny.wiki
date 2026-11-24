@@ -1,6 +1,7 @@
 **[Teeny](Home)**
 
 **Get started**
+- [Try it in your browser](Try-it-in-your-browser)
 - [Installation](Installation)
 - [Updating](Updating)
 - [Email and password recovery](Email-and-password-recovery)
