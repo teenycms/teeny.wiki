@@ -34,6 +34,14 @@ Only if you leave visitor counting on (**Preferences → Messages & statistics**
 
 Safer than most systems: plugins can't run code on your server, their styles only affect their own section, and their JavaScript runs in a sealed sandbox. New plugins start switched off so an owner can review them. Still, only install packages from people you trust.
 
+### Can visitors search my site?
+
+Yes, with the built-in **Site search** add-on. Open **Plugins**, switch on **Site search**, then add a **Search** section to any page (under **Add → Links**). You can also tick **Show a search icon in the site header**. Only live pages are searched; drafts and password-protected pages never appear. It's off until you switch it on.
+
+### Can I use Google Fonts?
+
+Yes. In **Style → Fonts from Google**, type the font's name (for example *Playfair Display*) and click **Add font**. Teeny downloads it once and saves it on your own website, so visitors never connect to Google and you don't need a cookie notice for it. Then pick it under **Heading font** or **Body font** and save your style. If your host blocks outgoing connections, Teeny tells you; ask your host to allow them.
+
 ### Can I edit the footer?
 
 Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, add links and social media icons, move it left, center or right, or hide it on a page. New sites start with "© 2026 Your Site · Built with Teeny CMS", which you're free to change or remove.

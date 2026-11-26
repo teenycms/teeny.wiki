@@ -34,6 +34,8 @@ Landing pages, portfolios, simple documentation, photo galleries and link-in-bio
 
 - **Click to edit.** Change text right on the page, and add sections from a side panel: hero, gallery, pricing, FAQ, contact form, countdown, popups and more (32 kinds).
 - **Three themes** (Minimal, Dark, Luxury) with your own colours and fonts, a light/dark switch for visitors, and four page alignments.
+- **Any font from Google Fonts**, saved on your own site, so visitors never connect to Google.
+- **Site search** as an optional add-on: a search box section and a search icon in the header.
 - **The things small sites need:** contact form with an inbox, newsletter sign-ups, visitor numbers without cookies, password-protected pages, a "coming soon" mode, owners and editors.
 - **Safe by default:** strong password hashing, two-factor sign-in, rate limits, strict content cleaning, and plugins that can't run code on your server. See [SECURITY.md](https://github.com/webzing/teeny/blob/main/SECURITY.md).
 
