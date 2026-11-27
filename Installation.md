@@ -8,7 +8,7 @@ Installing Teeny takes about two minutes. You only need a web host with PHP.
 
 ## Steps
 
-1. **Download** `teeny-cms-x.y.z.zip` (not the update zip) from the [latest release](https://github.com/webzing/teeny/releases/latest).
+1. **Download** `teeny-cms-x.y.z.zip` (not the update zip) from the [latest release](https://github.com/teenycms/teeny/releases/latest).
 2. **Upload** it with your host's File Manager (or FTP) into the folder for your site, for example `public_html`, and **Extract** it there. The files are at the top of the zip, so they land in the right place.
 3. **Check hidden files.** In cPanel's File Manager, turn on *Settings → Show Hidden Files* and make sure `.htaccess` is there. It protects your content.
 4. **Permissions:** the `data` and `uploads` folders must be writable (`755`, or `775` on some hosts).
@@ -28,7 +28,7 @@ Teeny works in a subfolder too, for example `https://your-site.com/site/`. Uploa
 
 ## nginx servers
 
-`.htaccess` files are ignored by nginx, so ask your host to add the rules from the [guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md#extra-nginx-servers) to your server block, above the PHP `location`.
+`.htaccess` files are ignored by nginx, so ask your host to add the rules from the [guide](https://github.com/teenycms/teeny/blob/main/docs/GUIDE.md#extra-nginx-servers) to your server block, above the PHP `location`.
 
 ## Behind Cloudflare
 
@@ -36,7 +36,7 @@ Turn on **SSL/TLS → Edge Certificates → Always Use HTTPS** so visitors alway
 
 ## Try it without a web host
 
-**In your browser, nothing to install.** Click [Open in GitHub Codespaces](https://codespaces.new/webzing/teeny?quickstart=1) and sign in to GitHub (a free account is fine). After about a minute Teeny opens in a new browser tab with the installer. If VS Code asks whether you trust the authors of the files, click **Trust Folder & Continue**. If no tab opens (your browser may block it), open the **Ports** tab at the bottom of VS Code and click the globe icon next to **Teeny CMS**. The test site lives in your own Codespace; stop or delete it when you're done. Step by step: [Try it in your browser](Try-it-in-your-browser).
+**In your browser, nothing to install.** Click [Open in GitHub Codespaces](https://codespaces.new/teenycms/teeny?quickstart=1) and sign in to GitHub (a free account is fine). After about a minute Teeny opens in a new browser tab with the installer. If VS Code asks whether you trust the authors of the files, click **Trust Folder & Continue**. If no tab opens (your browser may block it), open the **Ports** tab at the bottom of VS Code and click the globe icon next to **Teeny CMS**. The test site lives in your own Codespace; stop or delete it when you're done. Step by step: [Try it in your browser](Try-it-in-your-browser).
 
 **With PHP 8.1 or newer**, open a terminal in the Teeny folder and run:
 

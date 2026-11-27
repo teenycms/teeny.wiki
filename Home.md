@@ -1,10 +1,10 @@
 Welcome to the **Teeny** wiki. Teeny (short for Teeny CMS) is a simple website builder anyone can use, and **your whole website is just a folder**. Click any text on your page and type. There's no database to set up, so it runs on the cheapest shared hosting or a basic VPS.
 
-**[Download the latest version](https://github.com/webzing/teeny/releases/latest)** · [Website](https://teenycms.github.io) · [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
+**[Download the latest version](https://github.com/teenycms/teeny/releases/latest)** · [Website](https://teenycms.github.io) · [Changelog](https://github.com/teenycms/teeny/blob/main/CHANGELOG.md) · [Full user guide](https://github.com/teenycms/teeny/blob/main/docs/GUIDE.md)
 
 **Try it first, without a web host:** open your own private copy of Teeny in the browser, ready to install. If VS Code asks whether you trust the files, click **Trust Folder & Continue**. Step by step: [Try it in your browser](Try-it-in-your-browser).
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/webzing/teeny?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/teenycms/teeny?quickstart=1)
 
 ## Start here
 
@@ -40,11 +40,11 @@ Landing pages, portfolios, simple documentation, photo galleries and link-in-bio
 - **Shop, Product page and Event layouts**, with WhatsApp order buttons and an **RSVP** section for guests.
 - **6 extra themes and 5 extra plugins** that install in one click from the Studio.
 - **The things small sites need:** contact form with an inbox, newsletter sign-ups, visitor numbers without cookies, password-protected pages, a "coming soon" mode, owners and editors.
-- **Safe by default:** strong password hashing, two-factor sign-in, rate limits, strict content cleaning, and plugins that can't run code on your server. See [SECURITY.md](https://github.com/webzing/teeny/blob/main/SECURITY.md).
+- **Safe by default:** strong password hashing, two-factor sign-in, rate limits, strict content cleaning, and plugins that can't run code on your server. See [SECURITY.md](https://github.com/teenycms/teeny/blob/main/SECURITY.md).
 
 ## Getting help
 
-- Something broken? Check [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/webzing/teeny/issues).
+- Something broken? Check [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/teenycms/teeny/issues).
 - Found a security problem? Please report it privately: **Security → Report a vulnerability** on the repository. Don't open a public issue.
 
 ---

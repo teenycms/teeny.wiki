@@ -38,10 +38,10 @@ my-theme/
 - **Fonts:** pick `headingFont` and `bodyFont` from `classic`, `didone`, `modern`, `humanist`, `geometric` or `mono`. To use your own font, put the file in `fonts/`, add an `@font-face` rule in `theme.css` (`src: url(fonts/my.woff2)`), then set `font-family`.
 - **Selectors:** start every rule in `theme.css` with `.theme-my-theme` (your theme id).
 
-The shared layout lives in [`assets/site.css`](https://github.com/webzing/teeny/blob/main/assets/site.css), and all colours come from CSS variables:
+The shared layout lives in [`assets/site.css`](https://github.com/teenycms/teeny/blob/main/assets/site.css), and all colours come from CSS variables:
 `--tc-bg`, `--tc-surface`, `--tc-text`, `--tc-muted`, `--tc-accent`, `--tc-accent-text`, `--tc-border`,
 `--tc-font-heading`, `--tc-font-body`, `--tc-radius`, `--tc-wide`, `--tc-font-size`.
 
 **Install it:** zip the folder and upload it in **Style → Your themes**, or copy the folder into `themes/` by FTP.
-See [examples/theme-sand](https://github.com/webzing/teeny/tree/main/examples/theme-sand) for a complete example.
+See [examples/theme-sand](https://github.com/teenycms/teeny/tree/main/examples/theme-sand) for a complete example.
 

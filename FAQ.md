@@ -1,6 +1,6 @@
 ### Is Teeny free?
 
-Yes. It's free and open source under the [Apache License 2.0](https://github.com/webzing/teeny/blob/main/LICENSE). Use it for your own sites and for client work. If you share a modified version, it must use its own name and logo (see [NOTICE](https://github.com/webzing/teeny/blob/main/NOTICE)).
+Yes. It's free and open source under the [Apache License 2.0](https://github.com/teenycms/teeny/blob/main/LICENSE). Use it for your own sites and for client work. If you share a modified version, it must use its own name and logo (see [NOTICE](https://github.com/teenycms/teeny/blob/main/NOTICE)).
 
 ### Do I need a database?
 
@@ -60,7 +60,7 @@ Yes, right on the page: open any page in the editor and click the footer at the 
 
 ### Where's the changelog?
 
-[CHANGELOG.md](https://github.com/webzing/teeny/blob/main/CHANGELOG.md) lists every release and the files to upload.
+[CHANGELOG.md](https://github.com/teenycms/teeny/blob/main/CHANGELOG.md) lists every release and the files to upload.
 
 ---
 

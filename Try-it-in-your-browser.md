@@ -1,10 +1,10 @@
 Try Teeny in your own browser before you put it on a web host. GitHub Codespaces gives you a private copy that runs online, with nothing to install. You need a GitHub account (a free one is fine).
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/webzing/teeny?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/teenycms/teeny?quickstart=1)
 
 ## Steps
 
-1. **Open the link.** Click the button above (or go to <https://codespaces.new/webzing/teeny?quickstart=1>), sign in to GitHub if asked, and click **Create codespace**.
+1. **Open the link.** Click the button above (or go to <https://codespaces.new/teenycms/teeny?quickstart=1>), sign in to GitHub if asked, and click **Create codespace**.
 
 2. **Wait about a minute.** GitHub opens VS Code in your browser and shows "Setting up your codespace" while it gets ready.
 

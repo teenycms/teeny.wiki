@@ -16,7 +16,7 @@
 
 **Links**
 - [Website](https://teenycms.github.io)
-- [Download](https://github.com/webzing/teeny/releases/latest)
-- [User guide](https://github.com/webzing/teeny/blob/main/docs/GUIDE.md)
-- [Changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md)
-- [Security](https://github.com/webzing/teeny/blob/main/SECURITY.md)
+- [Download](https://github.com/teenycms/teeny/releases/latest)
+- [User guide](https://github.com/teenycms/teeny/blob/main/docs/GUIDE.md)
+- [Changelog](https://github.com/teenycms/teeny/blob/main/CHANGELOG.md)
+- [Security](https://github.com/teenycms/teeny/blob/main/SECURITY.md)

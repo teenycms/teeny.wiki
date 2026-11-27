@@ -24,6 +24,6 @@
 ## After updating
 
 - **The Studio looks old or broken** → Do a hard refresh (Ctrl+F5 or Cmd+Shift+R).
-- **Something stopped working** → Check that you uploaded every file listed in the [changelog](https://github.com/webzing/teeny/blob/main/CHANGELOG.md), or upload the whole update zip again.
+- **Something stopped working** → Check that you uploaded every file listed in the [changelog](https://github.com/teenycms/teeny/blob/main/CHANGELOG.md), or upload the whole update zip again.
 
-Still stuck? [Open an issue](https://github.com/webzing/teeny/issues) with your Teeny version (bottom of any Studio page), your PHP version and what you see.
+Still stuck? [Open an issue](https://github.com/teenycms/teeny/issues) with your Teeny version (bottom of any Studio page), your PHP version and what you see.
