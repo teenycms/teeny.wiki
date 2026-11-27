@@ -42,6 +42,18 @@ Yes, with the built-in **Site search** add-on. Open **Plugins**, switch on **Sit
 
 Yes. In **Style → Fonts from Google**, type the font's name (for example *Playfair Display*) and click **Add font**. Teeny downloads it once and saves it on your own website, so visitors never connect to Google and you don't need a cookie notice for it. Then pick it under **Heading font** or **Body font** and save your style. If your host blocks outgoing connections, Teeny tells you; ask your host to allow them.
 
+### Can I write a blog?
+
+Yes, with the built-in **News** add-on. Open **Plugins**, switch on **News**, then write posts under **News** in the top bar. Posts have a date, cover image, summary and category, appear at /news, and can be scheduled for a future date. Readers can follow them by RSS at /news/feed.xml.
+
+### Can guests RSVP to my event?
+
+Yes. Start a page from the **Event** layout, or add an **RSVP** section to any page. Replies arrive in **Messages → RSVPs** with a running total and a spreadsheet download. Set a reply-by date to close replies automatically.
+
+### Where do I get more themes and plugins?
+
+In your Studio: **Style → Get more themes** and **Plugins → Get more plugins**. Click **Install**. They download from teenycms.github.io and are checked like any upload. You can also download them from the [latest release](https://github.com/webzing/teeny/releases/latest) and upload the .zip yourself.
+
 ### Can I edit the footer?
 
 Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, add links and social media icons, move it left, center or right, or hide it on a page. New sites start with "© 2026 Your Site · Built with Teeny CMS", which you're free to change or remove.
