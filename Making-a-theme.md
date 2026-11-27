@@ -43,5 +43,5 @@ The shared layout lives in [`assets/site.css`](https://github.com/teenycms/teeny
 `--tc-font-heading`, `--tc-font-body`, `--tc-radius`, `--tc-wide`, `--tc-font-size`.
 
 **Install it:** zip the folder and upload it in **Style → Your themes**, or copy the folder into `themes/` by FTP.
-See [examples/theme-sand](https://github.com/teenycms/teeny/tree/main/examples/theme-sand) for a complete example.
+See [examples/theme-sand](https://github.com/teenycms/teeny/tree/main/examples/theme-sand) for a complete example, and the [official themes](https://github.com/teenycms/extras/tree/main/themes) for more.
 

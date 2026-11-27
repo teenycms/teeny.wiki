@@ -70,7 +70,7 @@ such as `var(--tc-accent)` are available.
 - It can draw and animate inside its own frame.
 - It **cannot** read cookies or the page around it, contact the Studio or other websites, open pop-ups or redirect the visitor.
 
-See [plugins/countdown](https://github.com/teenycms/teeny/tree/main/plugins/countdown) for a working example.
+See [plugins/countdown](https://github.com/teenycms/teeny/tree/main/plugins/countdown) for a working example, and the [official plugins](https://github.com/teenycms/extras/tree/main/plugins) for more.
 
 **Install it:** zip the folder and upload it in **Plugins**, or copy it into `plugins/` by FTP. New plugins
 start **switched off**, so an Owner can review them first.
