@@ -52,7 +52,7 @@ Yes. Start a page from the **Event** layout, or add an **RSVP** section to any p
 
 ### Where do I get more themes and plugins?
 
-In your Studio: **Style → Get more themes** and **Plugins → Get more plugins**. Click **Install**. They download from teenycms.github.io and are checked like any upload. You can also download them from the [latest release](https://github.com/webzing/teeny/releases/latest) and upload the .zip yourself.
+In your Studio: **Style → Get more themes** and **Plugins → Get more plugins**. Click **Install**. They download from teenycms.github.io and are checked like any upload. You can also download them from the [latest release](https://github.com/webzing/teeny/releases/latest) and upload the .zip yourself. To update one you already have, remove it and install it again.
 
 ### Can I edit the footer?
 
