@@ -20,5 +20,6 @@
 - [User guide](https://github.com/teenycms/teeny/blob/main/docs/GUIDE.md)
 - [Changelog](https://github.com/teenycms/teeny/blob/main/CHANGELOG.md)
 - [Security](https://github.com/teenycms/teeny/blob/main/SECURITY.md)
+- [Contributing](https://github.com/teenycms/teeny/blob/main/CONTRIBUTING.md)
 - [Themes and plugins](https://teenycms.github.io/extras/)
 - [Extras source](https://github.com/teenycms/extras)
