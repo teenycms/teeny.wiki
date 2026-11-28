@@ -54,6 +54,17 @@ Yes. Start a page from the **Event** layout, or add an **RSVP** section to any p
 
 In your Studio: **Style → Get more themes** and **Plugins → Get more plugins**. Click **Install**. They download from teenycms.github.io and are checked like any upload. You can also download them from the [themes and plugins page](https://teenycms.github.io/extras/) and upload the .zip yourself. When a newer version is out, a notice appears at the top of the Style or Plugins page: click **Update**. Your theme colours are kept, and plugins that were on stay on. Their source is on GitHub at [teenycms/extras](https://github.com/teenycms/extras).
 
+### Do I need a special theme for my kind of site?
+
+No. A theme is a starting point, and you can take any of them a long way yourself:
+
+- **Colours and fonts:** in **Style**, change the colours and pick heading and body fonts (including Google fonts).
+- **Alignment:** under a page's **Layout**, set it to normal, centered, left or right.
+- **Sections:** add, remove and reorder sections, a hero with a photo, a **Menu or price list**, a gallery, opening hours, a map, and more.
+- **Per section:** set each section's position, width and title size.
+
+For example, for a café you could start with **Minimal** or **Luxury**, warm up the colours, add a hero photo and a **Menu** section, and have a café site without installing anything extra. The official themes (like **Bistro**) are shortcuts that add extra polish, such as the printed-menu look, but they're never required.
+
 ### Can I edit the footer?
 
 Yes, right on the page: open any page in the editor and click the footer at the bottom. You can change the text, add links and social media icons, move it left, center or right, or hide it on a page. New sites start with "© 2026 Your Site · Built with Teeny CMS", which you're free to change or remove.
